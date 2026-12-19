@@ -90,7 +90,7 @@ if [ "$code" -eq 2 ]; then echo "The check did not run. See the message above.";
 
 The endoflife.ai API needs a key for every lookup, so this CLI needs one too. Without a key it checks nothing, says so, and exits with code `2`.
 
-A free key gives 150 requests a day and does not expire. It is emailed at once.
+A free key gives 50 requests a day and does not expire. It is emailed at once.
 
 [Get a free API key →](https://endoflife.ai/api#free-key)
 
