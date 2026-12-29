@@ -8,7 +8,7 @@ npx @endoflife-ai/eol-check
 
 Scans your project for version pins and tells you which runtimes are end-of-life, approaching EOL, or still supported. Powered by [endoflife.ai](https://endoflife.ai). Useful? A star helps other teams find it.
 
-**An API key is required.** A free key works. [Get one here](https://endoflife.ai/api#free-key) and set it as `EOL_API_KEY` (see [API key](#api-key)).
+**An API key is required.** A free key works. [Get one here](https://endoflife.ai/api?from=github-eol-check-cli#free-key) and set it as `EOL_API_KEY` (see [API key](#api-key)).
 
 ---
 
@@ -92,7 +92,7 @@ The endoflife.ai API needs a key for every lookup, so this CLI needs one too. Wi
 
 A free key gives 50 requests a day and does not expire. It is emailed at once.
 
-[Get a free API key →](https://endoflife.ai/api#free-key)
+[Get a free API key →](https://endoflife.ai/api?from=github-eol-check-cli#free-key)
 
 Set it as `EOL_API_KEY` (`ENDOFLIFE_API_KEY` is read as well):
 
@@ -107,7 +107,7 @@ npx @endoflife-ai/eol-check
 
 Each detected runtime is one request. If the daily limit of the key is reached, the CLI says so and says when the limit resets.
 
-Paid keys raise the limit: Starter is USD 89 a month for 10,000 requests a day, Pro is USD 299 a month for 100,000 requests a day (fair use). See [plans](https://endoflife.ai/api#get-key).
+Paid keys raise the limit: Starter is USD 89 a month for 10,000 requests a day, Pro is USD 299 a month for 100,000 requests a day (fair use). See [plans](https://endoflife.ai/api?from=github-eol-check-cli#get-key).
 
 ## CI integration
 
